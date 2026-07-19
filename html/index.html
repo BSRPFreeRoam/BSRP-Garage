@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BS Race Garage</title>
+    <style>html, body { background: transparent !important; }</style>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background: transparent !important;">
+    <div id="app" class="hidden">
+        <div class="shell">
+            <div class="panel left">
+                <div class="edge edge-top"></div>
+                <div class="edge edge-bottom"></div>
+                <div class="corner c-tl"></div>
+                <div class="corner c-tr"></div>
+                <div class="corner c-bl"></div>
+                <div class="corner c-br"></div>
+                <div class="glow-bar"></div>
+
+                <div class="brand">
+                    <div class="badge"><span class="pulse-dot"></span> FREE</div>
+                    <h1 id="shopName">BSRACE // GARAGE</h1>
+                    <div class="tag" id="subtitle">STORE · RETRIEVE</div>
+                    <div class="brand-line"></div>
+                    <div class="chip">
+                        <span class="chip-label">LOCATION</span>
+                        <span class="chip-val" id="garageName">Garage</span>
+                    </div>
+                </div>
+
+                <div class="stats-box">
+                    <div class="stat-line"><span>VEHICLES</span><b id="vehCount">0 / 40</b></div>
+                </div>
+
+                <div class="left-actions">
+                    <button type="button" class="btn primary" id="btnStore">STORE CURRENT</button>
+                    <button type="button" class="btn ghost" id="btnRefresh">REFRESH</button>
+                    <button type="button" class="btn danger" id="btnClose">CLOSE</button>
+                </div>
+            </div>
+
+            <div class="panel right">
+                <div class="edge edge-top"></div>
+                <div class="edge edge-bottom"></div>
+                <div class="corner c-tl"></div>
+                <div class="corner c-tr"></div>
+                <div class="corner c-bl"></div>
+                <div class="corner c-br"></div>
+                <div class="glow-bar"></div>
+
+                <div class="right-head">
+                    <div class="section-tag">YOUR VEHICLES</div>
+                    <h2 id="sectionTitle">Garage list</h2>
+                    <div class="search-wrap">
+                        <input type="text" id="search" placeholder="Search name / plate…" maxlength="32" autocomplete="off" />
+                    </div>
+                </div>
+
+                <div class="content fx-scroll" id="list">
+                    <div class="empty-hint">No vehicles stored yet. Drive into a garage and press STORE.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
